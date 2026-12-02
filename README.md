@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sharmi1188/dsa-problems/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0009-palindrome-number) |
+| [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
 ## Recursion
 |  |
 | ------- |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Sharmi1188/dsa-problems/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/Sharmi1188/dsa-problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sharmi1188/dsa-problems/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
 ## Two Pointers
 |  |
 | ------- |
@@ -74,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0042-trapping-rain-water) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
