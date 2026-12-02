@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Sharmi1188/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Sharmi1188/dsa-problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Sharmi1188/dsa-problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/Sharmi1188/dsa-problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Sharmi1188/dsa-problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Dynamic Programming
 |  |
 | ------- |
