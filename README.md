@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sharmi1188/dsa-problems/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0042-trapping-rain-water) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Sharmi1188/dsa-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sharmi1188/dsa-problems/tree/master/0035-search-insert-position) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Sharmi1188/dsa-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
