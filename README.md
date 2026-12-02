@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sharmi1188/dsa-problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sharmi1188/dsa-problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sharmi1188/dsa-problems/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Sharmi1188/dsa-problems/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
