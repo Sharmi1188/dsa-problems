@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Sharmi1188/dsa-problems/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/Sharmi1188/dsa-problems/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Sharmi1188/dsa-problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Sharmi1188/dsa-problems/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/Sharmi1188/dsa-problems/tree/master/0412-fizz-buzz) |
 | [0567-permutation-in-string](https://github.com/Sharmi1188/dsa-problems/tree/master/0567-permutation-in-string) |
 ## Two Pointers
 |  |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/Sharmi1188/dsa-problems/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Sharmi1188/dsa-problems/tree/master/1929-concatenation-of-array) |
 ## Sorting
 |  |
