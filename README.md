@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sharmi1188/dsa-problems/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0042-trapping-rain-water) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sharmi1188/dsa-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
