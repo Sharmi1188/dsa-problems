@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Sharmi1188/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Sharmi1188/dsa-problems/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/Sharmi1188/dsa-problems/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,10 +148,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/Sharmi1188/dsa-problems/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Sharmi1188/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Sharmi1188/dsa-problems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
+| [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
