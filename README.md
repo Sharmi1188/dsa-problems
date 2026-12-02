@@ -22,12 +22,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Sharmi1188/dsa-problems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sharmi1188/dsa-problems/tree/master/0160-intersection-of-two-linked-lists) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sharmi1188/dsa-problems/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Sharmi1188/dsa-problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Sharmi1188/dsa-problems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sharmi1188/dsa-problems/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Sharmi1188/dsa-problems/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Sharmi1188/dsa-problems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Sharmi1188/dsa-problems/tree/master/0160-intersection-of-two-linked-lists) |
 ## Greedy
 |  |
 | ------- |
