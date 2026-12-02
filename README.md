@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Sharmi1188/dsa-problems/tree/master/0014-longest-common-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Sharmi1188/dsa-problems/tree/master/0008-string-to-integer-atoi) |
+| [0014-longest-common-prefix](https://github.com/Sharmi1188/dsa-problems/tree/master/0014-longest-common-prefix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sharmi1188/dsa-problems/tree/master/0011-container-with-most-water) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Sharmi1188/dsa-problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
