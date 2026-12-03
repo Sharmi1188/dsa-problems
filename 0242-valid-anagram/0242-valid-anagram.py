@@ -4,5 +4,5 @@ class Solution(object):
          word2 = sorted(t)
          if word1== word2:
             return True
-         else:
-            return False
+    
+         return False
