@@ -10,6 +10,7 @@ class Solution(object):
                 count[i] += 1
             else:
                 count[i] = 1
+        for i in nums:
             if count[i]>1:
                 return True
         return False
