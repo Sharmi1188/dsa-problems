@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sharmi1188/dsa-problems/tree/master/0238-product-of-array-except-self) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Sharmi1188/dsa-problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sharmi1188/dsa-problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
@@ -189,5 +192,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sharmi1188/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
