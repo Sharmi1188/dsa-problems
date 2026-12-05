@@ -1,13 +1,17 @@
 class Solution(object):
     def isValid(self, s):
         stack=[]
-        for ch in s:
-            if ch=='(':
-                stack.append(')')
-            elif ch=='{':
-                stack.append('}')
-            elif ch=='[':
-                stack.append(']')
-            elif not  stack or stack.pop()!=ch:
-                return False
+        for i in s:
+            if i == '(' or i=='['or i=='{':
+                stack.append(i)
+            else :
+                if not stack:
+                    return False
+                top= stack.pop()
+                if i == ')' and top != '(':
+                    return False
+                if i == ']' and top != '[':
+                    return False
+                if i== '}' and top != '{':
+                    return False
         return len(stack)==0
