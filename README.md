@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sharmi1188/dsa-problems/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sharmi1188/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Sharmi1188/dsa-problems/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Sharmi1188/dsa-problems/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sharmi1188/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/Sharmi1188/dsa-problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Sharmi1188/dsa-problems/tree/master/0713-subarray-product-less-than-k) |
@@ -153,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Sharmi1188/dsa-problems/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 ## Simulation
 |  |
 | ------- |
@@ -166,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sharmi1188/dsa-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sharmi1188/dsa-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sharmi1188/dsa-problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sharmi1188/dsa-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Sharmi1188/dsa-problems/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sharmi1188/dsa-problems/tree/master/0977-squares-of-a-sorted-array) |
